@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="308bb699-3196-4d0e-95a8-fe76819de2a6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/stock_picker.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/notes.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/crontab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/entrypoint.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/run_analyzer" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/run_collector" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/collector/run_scorer" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/Dockerfile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/crontab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/entrypoint.sh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/run_discord_post" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/discord_bot/run_discord_post.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/analyzer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/collector.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/finnhub_client.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/indicators.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/market_hours.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/scorer.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/series.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/add_next_sp500_symbol.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/build_universe_once.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/manage_universe.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/test_single_analysis.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tools/test_single_quote.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/universe.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Dockerfile" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="ProjectErrors" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="374tWC5kqp78v1ncnMFoMQA3i9c" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/drew/PycharmProjects/ECE50863-Projects&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/services/collector" />
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-822845ee3bb5-JavaScript-PY-243.23654.177" />
+        <option value="bundled-python-sdk-91d3a02ef49d-43b77aa2d136-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-243.23654.177" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="308bb699-3196-4d0e-95a8-fe76819de2a6" name="Changes" comment="" />
+      <created>1766174200298</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1766174200298</updated>
+      <workItem from="1766174201345" duration="5129000" />
+      <workItem from="1767141775460" duration="54098000" />
+      <workItem from="1768962600244" duration="312000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

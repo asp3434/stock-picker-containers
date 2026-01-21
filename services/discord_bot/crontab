@@ -1,0 +1,6 @@
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+TZ=America/Denver
+
+# Run discord at :45, 08:00–14:00 MT. Script will skip outside 08:30–14:30 and skip holidays.
+45 8-14 * * 1-5 /usr/local/bin/run_discord_post >> /proc/1/fd/1 2>> /proc/1/fd/2

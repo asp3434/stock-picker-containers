@@ -1,0 +1,30 @@
+services:
+  collector:
+    build:
+      context: .
+      dockerfile: services/collector/Dockerfile
+    environment:
+      FINNHUB_TOKEN: "${FINNHUB_TOKEN}"
+      DB_PATH: "/data/stocks.sqlite3"
+      LOG_DIR: "/data/logs"
+      SECONDS_BETWEEN_REQUESTS: "${SECONDS_BETWEEN_REQUESTS:-1.5}"
+      TZ: "America/Denver"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+
+  discord_bot:
+    build:
+      context: .
+      dockerfile: services/discord_bot/Dockerfile
+    environment:
+      DISCORD_TOKEN: "${DISCORD_TOKEN}"
+      DISCORD_CHANNEL_ID: "${DISCORD_CHANNEL_ID}"
+      DB_PATH: "/data/stocks.sqlite3"
+      TZ: "America/Denver"
+      MAX_SYMBOLS: "10"
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
+    depends_on:
+      - collector

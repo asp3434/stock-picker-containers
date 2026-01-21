@@ -1,0 +1,77 @@
+[universe] SP500 symbols=503
+[universe] Finnhub US directory symbols=18966
+[universe] NASDAQ candidates (excluding SP500)=3057
+[universe] mcap progress 100 fetched=97 skipped=3
+[universe] mcap progress 200 fetched=196 skipped=4
+[universe] mcap progress 300 fetched=292 skipped=8
+[universe] mcap progress 400 fetched=391 skipped=9
+[universe] mcap progress 500 fetched=487 skipped=13
+[universe] mcap progress 600 fetched=585 skipped=15
+[universe] mcap progress 700 fetched=684 skipped=16
+[universe] mcap progress 800 fetched=781 skipped=19
+[universe] mcap progress 900 fetched=878 skipped=22
+[universe] mcap progress 1000 fetched=975 skipped=25
+[universe] mcap progress 1100 fetched=1072 skipped=28
+[universe] mcap progress 1200 fetched=1171 skipped=29
+[universe] mcap progress 1300 fetched=1269 skipped=31
+[universe] mcap progress 1400 fetched=1366 skipped=34
+[universe] mcap progress 1500 fetched=1461 skipped=39
+[universe] mcap progress 1600 fetched=1560 skipped=40
+[universe] mcap progress 1700 fetched=1650 skipped=50
+[universe] mcap progress 1800 fetched=1743 skipped=57
+[universe] mcap progress 1900 fetched=1840 skipped=60
+[universe] mcap progress 2000 fetched=1936 skipped=64
+[universe] mcap progress 2100 fetched=2032 skipped=68
+[universe] mcap progress 2200 fetched=2129 skipped=71
+[universe] mcap progress 2300 fetched=2225 skipped=75
+[universe] mcap progress 2400 fetched=2322 skipped=78
+[universe] mcap progress 2500 fetched=2420 skipped=80
+[universe] mcap progress 2600 fetched=2516 skipped=84
+[universe] mcap progress 2700 fetched=2613 skipped=87
+[universe] mcap progress 2800 fetched=2708 skipped=92
+[universe] mcap progress 2900 fetched=2805 skipped=95
+[universe] mcap progress 3000 fetched=2901 skipped=99
+[universe] NYSE candidates (excluding SP500+NASDAQ selection)=1284
+[universe] mcap progress 100 fetched=96 skipped=4
+[universe] mcap progress 200 fetched=191 skipped=9
+[universe] mcap progress 300 fetched=288 skipped=12
+[universe] mcap progress 400 fetched=382 skipped=18
+[universe] mcap progress 500 fetched=476 skipped=24
+[universe] mcap progress 600 fetched=570 skipped=30
+[universe] mcap progress 700 fetched=665 skipped=35
+[universe] mcap progress 800 fetched=763 skipped=37
+[universe] mcap progress 900 fetched=860 skipped=40
+[universe] mcap progress 1000 fetched=957 skipped=43
+[universe] mcap progress 1100 fetched=1045 skipped=55
+[universe] mcap progress 1200 fetched=1134 skipped=66
+[universe] final universe size=1203 (SP500=503, NASDAQ=400, NYSE=300)
+[universe] built raw list size=1203 (before quote validation)
+[universe] quote-validate progress 50/1203 kept=50 skipped=0
+[universe] quote-validate progress 100/1203 kept=100 skipped=0
+[universe] quote-validate progress 150/1203 kept=150 skipped=0
+[universe] quote-validate progress 200/1203 kept=200 skipped=0
+[universe] quote-validate progress 250/1203 kept=250 skipped=0
+[universe] quote-validate progress 300/1203 kept=300 skipped=0
+[universe] quote-validate progress 350/1203 kept=350 skipped=0
+[universe] quote-validate progress 400/1203 kept=400 skipped=0
+[universe] quote-validate progress 450/1203 kept=450 skipped=0
+[universe] quote-validate progress 500/1203 kept=500 skipped=0
+[universe] quote-validate progress 550/1203 kept=550 skipped=0
+[universe] quote-validate progress 600/1203 kept=600 skipped=0
+[universe] quote-validate progress 650/1203 kept=650 skipped=0
+[universe] quote-validate progress 700/1203 kept=700 skipped=0
+[universe] quote-validate progress 750/1203 kept=750 skipped=0
+[universe] quote-validate progress 800/1203 kept=800 skipped=0
+[universe] quote-validate progress 850/1203 kept=850 skipped=0
+[universe] quote-validate progress 900/1203 kept=900 skipped=0
+[universe] quote-validate progress 950/1203 kept=950 skipped=0
+[universe] skip symbol=LEN.WD reason=unusable_quote
+[universe] quote-validate progress 1000/1203 kept=999 skipped=1
+[universe] quote-validate progress 1050/1203 kept=1049 skipped=1
+[universe] quote-validate progress 1100/1203 kept=1099 skipped=1
+[universe] quote-validate progress 1150/1203 kept=1149 skipped=1
+[universe] quote-validate progress 1200/1203 kept=1199 skipped=1
+[universe] quote-validate progress 1203/1203 kept=1202 skipped=1
+[universe] wrote skipped symbols to /data/universe_skipped.txt count=1
+[universe] final list size=1202 (after quote validation)
+[universe] saved 1202 symbols to DB and /data/universe.txt

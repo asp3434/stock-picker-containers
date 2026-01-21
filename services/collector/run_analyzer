@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+# Pull env from PID 1 so cron has DB_PATH, etc.
+if [ -r /proc/1/environ ]; then
+  export $(tr '\0' '\n' < /proc/1/environ \
+    | grep -E '^(FINNHUB_TOKEN|DB_PATH|LOG_DIR|SECONDS_BETWEEN_REQUESTS|TZ)=' \
+    || true)
+fi
+
+cd /app
+exec python -m src.analyzer

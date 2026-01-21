@@ -1,0 +1,12 @@
+SHELL=/bin/sh
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+TZ=America/Denver
+
+# Run collector on the hour 08:00 to 14:00 MT
+0 8-14 * * 1-5 /usr/local/bin/run_collector >> /proc/1/fd/1 2>> /proc/1/fd/2
+
+# Run analyzer after collector (gives buffer)
+35 8-14 * * 1-5 /usr/local/bin/run_analyzer >> /proc/1/fd/1 2>> /proc/1/fd/2
+
+# Run scorer after analyzer (gives buffer)
+40 8-14 * * 1-5 /usr/local/bin/run_scorer >> /proc/1/fd/1 2>> /proc/1/fd/2

@@ -1,0 +1,84 @@
+## Check to see if it ran today
+sqlite3 -header -column data/stocks.sqlite3 "
+SELECT
+  date(datetime(ts_utc,'unixepoch','localtime')) AS day_local,
+  COUNT(*) AS rows_written
+FROM snapshots
+GROUP BY day_local
+ORDER BY day_local DESC
+LIMIT 10;
+"
+
+## Check the logs from the cronjobs
+docker compose logs --since "24h" collector | tail -n 200
+
+## To force run the script outside the trading hours
+docker compose exec -T -e FORCE_RUN=1 collector sh -lc '/usr/local/bin/run_collector'
+
+## To run the analyzer
+docker compose exec -T collector sh -lc '/usr/local/bin/run_analyzer'
+
+## to run the scorer
+docker compose exec -T collector sh -lc '/usr/local/bin/run_scorer'
+
+## To see all indicators for a specific run for a specific symbol
+docker compose exec -T collector sh -lc 'python - <<PY
+import sqlite3
+con = sqlite3.connect("/data/stocks.sqlite3")
+con.row_factory = sqlite3.Row
+cur = con.cursor()
+
+rows = cur.execute(
+    """
+    SELECT timeframe, price, rsi14, macd_hist
+    FROM indicators
+    WHERE run_id = ?
+      AND symbol = ?
+    ORDER BY timeframe
+    """,
+    (1, "AAPL"),
+).fetchall()
+
+for r in rows:
+    print(dict(r))
+PY'
+
+# Check top 10 scores
+sqlite3 -header -column data/stocks.sqlite3 "
+SELECT s.symbol,
+       ROUND(s.score_total, 2) AS score,
+       ROUND(s.score_rsi, 2)   AS rsi,
+       ROUND(s.score_price, 2) AS price,
+       ROUND(s.score_macd, 2)  AS macd
+FROM scores s
+JOIN runs r ON r.run_id = s.run_id
+WHERE r.scored_at_utc IS NOT NULL
+ORDER BY r.ts_utc DESC, s.score_total DESC
+LIMIT 10;
+"
+
+# Check bottom 10 scores
+sqlite3 -header -column data/stocks.sqlite3 "
+SELECT s.symbol,
+       ROUND(s.score_total, 2) AS score,
+       ROUND(s.score_rsi, 2)   AS rsi,
+       ROUND(s.score_price, 2) AS price,
+       ROUND(s.score_macd, 2)  AS macd
+FROM scores s
+JOIN runs r ON r.run_id = s.run_id
+WHERE r.scored_at_utc IS NOT NULL
+ORDER BY r.ts_utc DESC, s.score_total ASC
+LIMIT 10;
+"
+
+# Remove a symbol from universe and database
+docker compose exec -T collector sh -lc "python -m src.tools.manage_universe remove_everywhere BADSYM"
+
+#Remove a symbol from universe only
+docker compose exec -T collector sh -lc "python -m src.tools.manage_universe remove_universe_only BADSYM"
+
+#add a symbol to start capturing moving forward
+docker compose exec -T collector sh -lc "python -m src.tools.manage_universe add NVDA PLTR"
+
+#manually run the discord bot
+docker compose exec -e FORCE_POST=1 discord_bot sh -lc "/usr/local/bin/run_discord_post"
