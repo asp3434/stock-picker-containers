@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Docker / runtime
+logs/
+data/
+*.log
+
+notes.txt
+
+# SQLite
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Environment
+.env
+
+# Editors
+.vscode/
+.idea/
+
