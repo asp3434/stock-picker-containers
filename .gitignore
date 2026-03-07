@@ -1,6 +1,7 @@
 # Python
 .venv/
 __pycache__/
+tools/__pycache__/
 *.pyc
 
 # Docker / runtime
@@ -22,3 +23,4 @@ notes.txt
 .vscode/
 .idea/
 
+src/__pycache__/
